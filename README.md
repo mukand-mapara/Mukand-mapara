@@ -84,10 +84,21 @@ I build dynamic and responsive web applications that focus on great user experie
   <a href="https://github.com/mukand-mapara">
     <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=npm&svgfill=cb3837" alt="npm"/>
   </a>
-  <a href="https://github.com/mukand-mapara">
+
+  
+
+
+  <a href="https://www.netlify.com/">
+  <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=netlify&svgfill=00C7B7" alt="Netlify"/>
+</a>
+
+<a href="https://vercel.com/">
+  <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=vercel&svgfill=ffffff" alt="Vercel"/>
+</a>
+  <!-- <a href="https://github.com/mukand-mapara">
     <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=windows&svgfill=00adef" alt="Windows"/>
-  </a>
-<!--   <a href="https://github.com/mukand-mapara">
-    <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=vscode&svgfill=007acc" alt="VS Code"/>
   </a> -->
+<a href="https://github.com/mukand-mapara">
+  <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=visualstudiocode&svgfill=007ACC" alt="VS Code"/>
+</a>
 </p>
