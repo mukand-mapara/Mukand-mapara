@@ -85,9 +85,9 @@ I build dynamic and responsive web applications that focus on great user experie
     <img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=npm&svgfill=cb3837" alt="npm"/>
   </a>
 
-<a href="https://aws.amazon.com/s3/">
+<!-- <a href="https://aws.amazon.com/s3/">
   <img src="https://img.utdstc.com/icon/3a0/65a/3a065a24ba9c3a5f70f33478c1000f7c295a6520f8821b96346bacf0f915143b:600" alt="Amazon S3" width="50" height="50"/>
-</a>
+</a> -->
 
 
   <a href="https://www.netlify.com/">
